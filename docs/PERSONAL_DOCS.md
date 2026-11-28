@@ -84,8 +84,8 @@ progress/
 ├── <track>/                           one folder per track you learn (practice or theory)
 │   ├── mistakes.md cheatsheet.md      what is specific to that language or tool
 │   ├── approaches.md revisits.md      alternate methods; exercises to redo with a later concept
-│   ├── notes/                         study notes: every explanation from the sessions, written
-│   │                                  up in full, one file per topic, for revision
+│   ├── notes/                         study notes: every explanation from the sessions, kept
+│   │                                  lean, one file per topic, for revision
 │   ├── drills/                        one report per drill: your answer against the real issues
 │   ├── mocks/                         one report per mock interview; hidden/ holds the
 │   │                                  scored hidden tests of each mock (`dojo-mock`)
@@ -114,7 +114,11 @@ progress/
 - **Written by**: the tutor, during the session, in the same words and examples used in chat,
   as soon as the explanation lands; one file per topic, `<topic>.md` in snake_case (what it is,
   the problem it solves, a small concrete example, a table where it helps, a "Check:" question,
-  "Read later"); a later explanation of the same topic extends its file.
+  "Read later"); a later explanation of the same topic is merged into its file.
+- **Kept lean**: only what the learner needs to revise from, nothing said twice, no retelling of
+  the chat. Before adding to a note the tutor reads the whole file, puts the new point where it
+  belongs, rewrites what it changes and deletes what is stale or repeated, so the file stays one
+  current account rather than a log of additions.
 - **Used by**: the learner, for revision (before an interview, after time away); the cheat
   sheet keeps one line per concept and points here for the detail.
 - **Shape**: `notes/README.md` lists every topic (topic, date learnt, file); each file is dated

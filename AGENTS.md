@@ -304,8 +304,8 @@ Every settings, mix or module change gets a dated line with its reason under Pla
   in the question instead, without opening an exercise that is due as a redo.
 - Study notes (`progress/<track>/notes/`; ideas that hold in any language, and topics no track
   covers, in `progress/extra/notes/`): every explanation you give in a session (a drill gap, a question, a
-  correction, a repair) is written up there in full as soon as it lands, with the same examples
-  as in chat but written to **stand alone**: read weeks later with no memory of the chat, every
+  correction, a repair) is written up there as soon as it lands, with the same examples
+  as in chat, written to **stand alone**: read weeks later with no memory of the chat, every
   sentence is complete and plain, every term is defined where it first appears, every claim says
   why ("tests run once in a `Stop` hook, because a hook after every edit would make Claude slow",
   never "that is Stop's job"), with no shorthand, no "my idea" or "as above", and nothing that
@@ -313,9 +313,15 @@ Every settings, mix or module change gets a dated line with its reason under Pla
   track's concepts, or what the learner asked to understand); a side question asked to understand an example (what
   a command does) gets a sentence inside the note it serves, never a note of its own: one file
   per topic (`<topic>.md`, snake_case; a later explanation of the
-  same topic extends its file), listed in the folder's `README.md`, so the learner can revise
+  same topic is merged into it), listed in the folder's `README.md`, so the learner can revise
   from it (`docs/PERSONAL_DOCS.md`). The cheat sheet keeps the one-line version. Never solution
   code.
+  **Lean: only what the learner needs to revise from**: the idea, why it holds, one example, the
+  answer they would give; no retelling of the chat, no side detail, nothing said twice. **Before
+  adding to an existing note, read the whole file**: put the new point in the section it belongs
+  to, rewrite what it changes, and delete what is now stale or repeated, so the file reads as one
+  current account, never a log of additions. A file that grew by more than the new point needs
+  is cut back before you move on.
 - Alternate methods (`progress/<track>/approaches.md`; a method that holds in any language in
   `progress/extra/approaches.md`): only for a likely interview follow-up or a
   reusable pattern; in words, **Main** (write first) and **Follow-up** (when asked to improve)
